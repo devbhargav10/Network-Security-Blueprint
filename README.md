@@ -1,76 +1,68 @@
 # Network Security Blueprint
 
-A structured, vendor-aware learning and design repository for enterprise networking, Cisco security technologies, zero-trust access, network operations, troubleshooting, and hands-on defensive labs.
+A structured enterprise networking, Cisco security, zero-trust, operations, troubleshooting, and hands-on defensive learning repository. It combines HLD/LLD design references, Cisco technology maps, CCNA-to-CCNP curriculum, network diagrams, labs, and operational guides.
 
-> **Purpose:** understand how an enterprise network is designed, how identity and device posture shape access, how Cisco products fit into a layered architecture, and how to operate and troubleshoot those controls safely.
->
-> **Scope note:** this is an educational reference architecture and lab guide. Product capabilities, licensing, deployment models, and names evolve; validate production designs against current Cisco documentation and your organization's requirements.
+> **Scope:** educational reference and learning material, not official Cisco courseware or an implementation guarantee. Product names, features, licensing, exam blueprints, and deployment models change. Validate production designs and exam study plans against current Cisco documentation.
 
 ## Start here
 
-1. [Learning roadmap](docs/LEARNING-ROADMAP.md) — staged progression from networking basics to enterprise security operations.
-2. [High-Level Design (HLD)](docs/architecture/HLD-ENTERPRISE-NETWORK-SECURITY.md) — enterprise topology, zones, trust boundaries, and control-plane design.
-3. [Low-Level Design (LLD)](docs/architecture/LLD-IDENTITY-ACCESS-AND-POSTURE.md) — policy flow, components, interfaces, decision logic, and operational details.
-4. [Cisco technology map](docs/cisco/CISCO-TECHNOLOGY-MAP.md) — product roles, integration patterns, and selection boundaries.
-5. [Network diagrams](docs/diagrams/README.md) — Mermaid architecture and packet-flow diagrams.
-6. [Security labs](docs/labs/README.md) — safe, controlled, defensive exercises.
-7. [Troubleshooting handbook](docs/troubleshooting/TROUBLESHOOTING-HANDBOOK.md) — layered triage and common identity/access failures.
+1. [Learning roadmap](docs/LEARNING-ROADMAP.md) — staged progression from fundamentals to enterprise security.
+2. [HLD](docs/architecture/HLD-ENTERPRISE-NETWORK-SECURITY.md) — topology, zones, trust boundaries, security controls and resilience.
+3. [LLD](docs/architecture/LLD-IDENTITY-ACCESS-AND-POSTURE.md) — Cisco ISE/NAC, identity, posture, policy, enforcement, dependencies and failure handling.
+4. [Cisco technology map](docs/cisco/CISCO-TECHNOLOGY-MAP.md) — product roles, integration patterns, capability selection and limitations.
+5. [CCNA + CCNP track](docs/ccna-ccnp/README.md) — syllabus, study guides, switching/routing labs and enterprise troubleshooting.
+6. [Network diagrams](docs/diagrams/README.md) — Mermaid architecture, packet paths, NAC and response flows.
+7. [Security labs](docs/labs/README.md) — controlled, authorized defensive exercises.
+8. [Troubleshooting handbook](docs/troubleshooting/TROUBLESHOOTING-HANDBOOK.md) — identity/access and network triage.
 
 ## Repository structure
 
 ```text
 Network-Security-Blueprint/
 ├── README.md
-├── docs/
-│   ├── architecture/
-│   │   ├── HLD-ENTERPRISE-NETWORK-SECURITY.md
-│   │   └── LLD-IDENTITY-ACCESS-AND-POSTURE.md
-│   ├── cisco/
-│   │   └── CISCO-TECHNOLOGY-MAP.md
-│   ├── diagrams/
-│   │   └── README.md
-│   ├── labs/
-│   │   └── README.md
-│   ├── troubleshooting/
-│   │   └── TROUBLESHOOTING-HANDBOOK.md
-│   └── LEARNING-ROADMAP.md
-└── CONTRIBUTING.md
+├── CONTRIBUTING.md
+└── docs/
+    ├── architecture/       # HLD and LLD
+    ├── cisco/              # Cisco portfolio and capability map
+    ├── ccna-ccnp/          # CCNA, CCNP ENCOR, labs, troubleshooting, official sources
+    ├── diagrams/           # Mermaid network/security diagrams
+    ├── labs/               # Defensive hands-on and tabletop exercises
+    ├── troubleshooting/    # Operational diagnostic handbook
+    └── LEARNING-ROADMAP.md  # Staged learning plan
 ```
 
 ## Core learning model
 
 **Connect → Identify → Assess → Authorize → Protect → Observe → Respond → Recover → Improve**
 
-This blueprint uses a fictional enterprise as a repeatable reference case. Designs are vendor-aware but should explain the security outcome first, then map to Cisco and other technologies where appropriate.
+Learn the networking behavior first, understand the business/security requirement, then map to suitable Cisco or interoperable controls. Use a fictional enterprise as the repeatable case study.
 
-## Topics covered
+## Topics
 
-- Ethernet, TCP/IP, subnetting, VLANs, routing, DNS, DHCP, NAT, ACLs, wireless, VPNs
-- Segmentation, network access control, 802.1X, RADIUS, TACACS+, identity and device profiling
+- Ethernet, TCP/IP, IPv4/IPv6, subnetting, VLANs, switching, STP, EtherChannel, routing, OSPF, BGP concepts, DNS, DHCP, NAT, ACLs, QoS, wireless, VPN and WAN
+- Enterprise campus, branch, data center, cloud, segmentation, VRF, underlay/overlay, resilience, telemetry and network assurance
+- AAA, 802.1X, EAP, RADIUS, TACACS+, identity, posture, profiling, guest/BYOD and TrustSec/SGT concepts
 - Cisco ISE, Duo, Secure Access, Secure Client, Secure Firewall, Umbrella, Secure Endpoint, Secure Email, Secure Network Analytics, XDR, Splunk, Talos
-- Catalyst, Catalyst Center, Meraki, SD-WAN, ThousandEyes, TrustSec/SGT, Secure Workload, Cyber Vision and AI Defense
-- Zero trust, least privilege, posture, telemetry, incident response, resilient design and change management
-- Safe lab planning, troubleshooting methods, architecture diagrams and a staged learning roadmap
+- Catalyst, Catalyst Center, Meraki, SD-WAN, ThousandEyes, Secure Workload, Cyber Vision/Industrial Threat Defense and AI Defense
+- Security operations, troubleshooting, automation/API design, incident response, change control, rollback and recovery
+- CCNA foundations and CCNP Enterprise core/advanced study path
 
-## How to use this repository
+## How to use
 
-- Read HLD before LLD; understand the business/security problem before memorizing products.
-- Use Mermaid diagrams as conceptual maps, not exact vendor deployment drawings.
+- Read HLD before LLD; understand requirements and trust boundaries before product configuration.
+- Use diagrams as logical models, not exact vendor deployment drawings.
 - Run labs only in a network you own or are explicitly authorized to test.
-- Record assumptions, evidence, expected behavior, observed behavior, rollback, and lessons learned.
-- For product-specific configuration, use the official Cisco documentation linked in the relevant guide.
+- Record assumptions, platform/software versions, expected and observed behavior, evidence, rollback and lessons.
+- For product configuration, use the official Cisco references in the relevant guide and validate release/licensing support.
+- For certification study, follow Cisco's current exam blueprint. The CCNA blueprint is transitioning in 2027; see the [exam-version note](docs/ccna-ccnp/README.md).
 
-## Documentation status
-
-This is a growing learning blueprint. HLD/LLD and the initial product, lab, troubleshooting, diagram, and roadmap guides establish the baseline. Product-specific implementation guides and lab expansions can be added iteratively.
-
-## References
+## Official starting points
 
 - [Cisco Security portfolio](https://www.cisco.com/site/us/en/products/security/index.html)
 - [Cisco Network Security](https://www.cisco.com/site/us/en/products/security/network-security/index.html)
 - [Cisco Zero Trust](https://www.cisco.com/site/us/en/solutions/security/zero-trust/index.html)
-- [Cisco software portfolio](https://www.cisco.com/site/us/en/products/software/index.html)
+- [Cisco CCNA](https://www.cisco.com/site/us/en/learn/training-certifications/certifications/enterprise/ccna/index.html)
+- [Cisco CCNP Enterprise](https://www.cisco.com/site/us/en/learn/training-certifications/certifications/enterprise/ccnp-enterprise/index.html)
+- [Cisco Learning Network](https://learningnetwork.cisco.com/)
 
-## Contributing
-
-See [CONTRIBUTING.md](CONTRIBUTING.md) for documentation and diagram standards.
+See [CONTRIBUTING.md](CONTRIBUTING.md) for standards for technical content, diagrams, labs, and safe documentation.
