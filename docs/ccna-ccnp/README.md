@@ -38,7 +38,7 @@ This track extends the blueprint with foundational and professional enterprise n
 ## Curriculum files
 
 - [CCNA syllabus and study notes](CCNA-STUDY-GUIDE.md)
-- [CCNP Enterprise ENCOR study guide](CCNP-ENCOR-STUDY-GUIDE.md)
+- [CCNP Enterprise ENCOR study guide](CCNP-ENCOR-STUDY-GUIDE.md)\n- [CCNP Enterprise topic-by-topic master handbook](CCNP-ENTERPRISE-TOPIC-BY-TOPIC-HANDBOOK.md) — small concepts explained across switching, routing, BGP, OSPF, WAN, QoS, multicast, wireless, VRF, EVPN, security, AAA, telemetry, automation and troubleshooting
 - [Switching and routing labs](SWITCHING-ROUTING-LABS.md)
 - [Enterprise troubleshooting scenarios](ENTERPRISE-TROUBLESHOOTING.md)
 - [Official source register](CISCO-OFFICIAL-SOURCES.md)
