@@ -11,7 +11,7 @@ A structured enterprise networking, Cisco security, zero-trust, operations, trou
 3. [LLD](docs/architecture/LLD-IDENTITY-ACCESS-AND-POSTURE.md) — Cisco ISE/NAC, identity, posture, policy, enforcement, dependencies and failure handling.
 4. [Cisco technology map](docs/cisco/CISCO-TECHNOLOGY-MAP.md) — product roles, integration patterns, capability selection and limitations.
 5. [CCNA + CCNP track](docs/ccna-ccnp/README.md) — syllabus, study guides, switching/routing labs and enterprise troubleshooting.
-6. [Network diagrams](docs/diagrams/README.md) — Mermaid architecture, packet paths, NAC and response flows.
+6. [Configuration cookbook](docs/configs/IOS-XE-CONFIG-COOKBOOK.md) — VLANs, STP, EtherChannel, HSRP, OSPF, BGP, NAT, VPN concepts, AAA and management hardening.\n7. [Cisco product deep dives](docs/cisco/products/PRODUCT-DEEP-DIVES.md) — ISE, Secure Firewall, Secure Access, Duo, Endpoint, SIEM/XDR, SD-WAN, SD-Access, Workload and OT.\n8. [Attack mapping and incident response](docs/playbooks/ATTACK-MAPPING-AND-IR-PLAYBOOKS.md) — ATT&CK mapping and response playbooks.\n9. [Network automation guide](docs/automation/NETWORK-AUTOMATION-PRACTICAL-GUIDE.md) — Python, Netmiko, Ansible, RESTCONF, API safety and CI.\n10. [Theory deep dives](docs/deep-dives/ENTERPRISE-NETWORK-SECURITY-THEORY.md) — PKI, EAP-TLS, DMARC, VXLAN/EVPN, IPv6, wireless, API security, QoS and governance.\n11. [Practice and design bank](docs/practice/CCNA-CCNP-QUESTION-AND-DESIGN-BANK.md) — small-topic questions, CCNP scenarios and presales exercises.\n12. [Network diagrams](docs/diagrams/README.md) — Mermaid architecture, packet paths, NAC and response flows.
 7. [Security labs](docs/labs/README.md) — controlled, authorized defensive exercises.
 8. [Troubleshooting handbook](docs/troubleshooting/TROUBLESHOOTING-HANDBOOK.md) — identity/access and network triage.
 
@@ -23,7 +23,12 @@ Network-Security-Blueprint/
 ├── CONTRIBUTING.md
 └── docs/
     ├── architecture/       # HLD and LLD
-    ├── cisco/              # Cisco portfolio and capability map
+    ├── cisco/              # Cisco portfolio, capability map and product deep dives
+    ├── configs/            # IOS XE configuration cookbook
+    ├── playbooks/          # ATT&CK mapping and incident response runbooks
+    ├── automation/         # Python, Ansible, RESTCONF and safe pipeline
+    ├── deep-dives/         # PKI, EAP-TLS, EVPN, IPv6, API, QoS and frameworks
+    ├── practice/           # CCNA/CCNP practice and enterprise design prompts
     ├── ccna-ccnp/          # CCNA, CCNP ENCOR, labs, troubleshooting, official sources
     ├── diagrams/           # Mermaid network/security diagrams
     ├── labs/               # Defensive hands-on and tabletop exercises
