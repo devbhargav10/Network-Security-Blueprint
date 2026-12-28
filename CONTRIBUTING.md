@@ -1,30 +1,27 @@
 # Contributing
 
-## Documentation principles
+Contributions should improve technical accuracy, clarity, and practical value.
 
-- Explain the problem and security outcome before naming a product.
-- Keep HLD (logical architecture, boundaries, requirements) separate from LLD (components, policy, interfaces, failure behavior, tests).
-- Label assumptions, illustrative examples, and version-sensitive product details.
-- Prefer official vendor documentation for product behavior and link to the source.
-- Do not publish secrets, customer details, real IPs, credentials, certificates, or sensitive network diagrams.
-- Labs must be defensive, scoped, reversible, and safe for isolated or explicitly authorized environments.
+## Before submitting
 
-## Mermaid diagrams
+- Check the roadmap and existing guides to avoid duplicate material.
+- Prefer updating an existing guide over creating another guide for the same topic.
+- Keep the learning progression clear: fundamentals, design, implementation, operations, and troubleshooting.
+- Cite official vendor documentation for product-specific claims, commands, licensing, and supported versions.
+- Label assumptions, examples, and version-sensitive details clearly.
 
-- Use Mermaid fenced blocks.
-- Show flow direction, trust boundaries, policy decisions, enforcement points, and telemetry where relevant.
-- Keep diagrams logical unless implementation details are verified.
-- Validate syntax and explain acronyms in accompanying text.
+## Technical content
 
-## Lab format
+- Include platform and software context when it affects a command or feature.
+- Explain prerequisites, expected output, verification, and rollback for configuration examples.
+- Do not include real credentials, customer information, third-party public IPs, or private network diagrams.
+- Use fictional names and RFC 1918 addresses in examples.
+- Keep labs defensive and restricted to networks and systems the operator owns or is authorized to test.
 
-Each lab should include objective, authorized scope, prerequisites, topology, risk controls, steps, expected and observed results, evidence, cleanup/rollback, and lessons.
+## Diagrams and labs
 
-## Pull request checklist
+Use Mermaid where practical. Label trust boundaries, traffic direction, control plane/data plane, and external dependencies. Each lab should document objective, authorized scope, prerequisites, risk controls, steps, expected results, evidence, and cleanup.
 
-- [ ] Links work and headings are clear
-- [ ] Product/version claims have authoritative references
-- [ ] No sensitive information or secrets
-- [ ] Diagram labels and flow directions are understandable
-- [ ] Lab safety and authorization are explicit
-- [ ] HLD/LLD boundaries remain clear
+## Pull requests
+
+Describe the problem, files changed, sources checked, and validation performed. Identify commands or labs that were not executed.
